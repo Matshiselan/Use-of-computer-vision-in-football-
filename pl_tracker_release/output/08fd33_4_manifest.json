@@ -1,0 +1,44 @@
+{
+  "created_at": "2026-03-16T19:53:19.914389+00:00",
+  "video_path": "F:\\playground\\Use-of-computer-vision-in-football-\\pl_tracker_release\\input_videos\\08fd33_4.mp4",
+  "fps": 25.0,
+  "frame_size_wh": [
+    1920,
+    1080
+  ],
+  "total_frames": 750,
+  "homography_3x3": [
+    [
+      0.22715892995547865,
+      -0.026864991284868602,
+      -63.603654823759584
+    ],
+    [
+      -0.01308002475889938,
+      -0.09379741552307978,
+      121.82749647364065
+    ],
+    [
+      0.0008771710658172071,
+      0.0012420308016194337,
+      0.5814923396281403
+    ]
+  ],
+  "calib_reprojection_error_m": 2.6156695895600962e-14,
+  "parameters": {
+    "iou_threshold_high": 0.3,
+    "iou_threshold_low": 0.1,
+    "reid_cos_threshold": 0.4,
+    "t_short_occlusion": 10,
+    "t_long_occlusion": 50,
+    "max_human_speed_ms": 12.0,
+    "speed_ema_alpha": 0.3,
+    "kalman_q_pos": 0.5,
+    "kalman_q_vel": 2.0,
+    "kalman_r": 0.8,
+    "trail_seconds": 5,
+    "leaderboard_refresh_s": 3.0
+  },
+  "total_id_switches": 0,
+  "origin_convention": "bottom-left corner of pitch (x=length 0..105m, y=width 0..68m)"
+}

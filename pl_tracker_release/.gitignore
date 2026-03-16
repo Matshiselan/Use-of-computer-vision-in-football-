@@ -1,0 +1,9 @@
+# Ignore .mp4 files in sample_output directory
+sample_output/*.mp4
+input_videos/*.mp4
+input_videos/*.avi
+output/*.mp4
+output/*.avi
+
+# Ignore .pt files (PyTorch model files)
+*.pt

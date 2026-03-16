@@ -1,0 +1,10 @@
+# Required
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+filterpy>=1.4.5
+lapx>=0.5.5
+
+# Strongly recommended (best detection quality)
+ultralytics>=8.0.0   # YOLOv8; auto-downloads yolov8n.pt on first run
