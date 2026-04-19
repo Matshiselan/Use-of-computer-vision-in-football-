@@ -8,3 +8,10 @@ lapx>=0.5.5
 
 # Strongly recommended (best detection quality)
 ultralytics>=8.0.0   # YOLOv8; auto-downloads yolov8n.pt on first run
+
+# Additions and pins for compatibility
+transformers>=5.4.0
+pillow<12.0
+idna==3.7
+packaging>=23.2,<25
+# If using gradio, roboflow, streamlit, langchain-core, ensure their versions are compatible with these pins
